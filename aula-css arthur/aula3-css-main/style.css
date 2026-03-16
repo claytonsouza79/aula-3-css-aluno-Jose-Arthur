@@ -1,0 +1,48 @@
+@import url("@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700;800&display=swap');");
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: 'poppins', sans-serif;
+}
+/*a cor do plano de fundo do site será índigo*/
+body{
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+    background-color: indigo;
+}
+.container{
+display: flex;
+justify-content: center;
+align-items: center;
+flex-wrap: wrap;
+max-width: 1200px;
+}
+.container .card{
+    position: relative;
+    width: 320px;
+    height: 440px;
+    /*sombras ajustadas para brilho sutil azulado*/
+    box-shadow: inset 5px 5px 5px skyblue,inset -5px -5px 15px gold,5px 5px 15px rgb(217, 255, 0);
+}
+.container .card .box{
+    position: absolute;
+    top: 20px;
+    left: 20px;
+right: 20px;
+bottom: 20px;
+background: skyblue;
+border: 2px solid #222;
+border-radius: 15px;
+display: flex;
+justify-content: center;
+align-items: center;
+transition: 0,5;
+}
+.container .card:hover .box{
+    transform: translateY(-50px);
+    background: linear-gradient(45deg, #ff0000, #2600ff);
+    box-shadow: 0 15px 35px rgba(16, 0, 233, 0.4);
+}
+
